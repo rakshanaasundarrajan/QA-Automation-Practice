@@ -17,3 +17,13 @@ Steps:
 
 Expected Result:
 Error message should be displayed.
+## Test Case 3: Empty Login Fields
+
+Steps:
+1. Open the login page.
+2. Leave username empty.
+3. Leave password empty.
+4. Click Login.
+
+Expected Result:
+Validation messages should be displayed.
