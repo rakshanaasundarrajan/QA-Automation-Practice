@@ -11,3 +11,16 @@ Steps:
 
 Expected Result:
 User should be registered successfully.
+
+## Test Case 2: Registration with Invalid Email
+
+Steps:
+1. Open the registration page.
+2. Enter a valid username.
+3. Enter an invalid email: abc123
+4. Enter a valid password.
+5. Click Register.
+
+Expected Result:
+An error message should be displayed:
+"Please enter a valid email address."
